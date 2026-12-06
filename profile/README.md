@@ -6,15 +6,9 @@
 
   <!-- Badges d'information et liens rapides -->
   <p>
-    <a href="https://www.iut-velizy-rambouillet.uvsq.fr/">
-      <img src="https://img.shields.io/badge/Site_Officiel-IUT_Vélizy--Rambouillet-005596?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site IUT" />
-    </a>
-    <a href="https://www.uvsq.fr/">
-      <img src="https://img.shields.io/badge/Université-UVSQ-008489?style=for-the-badge&logo=academia&logoColor=white" alt="UVSQ" />
-    </a>
-    <a href="https://ent.uvsq.fr/">
-      <img src="https://img.shields.io/badge/Portail-ENT_UVSQ-2E3440?style=for-the-badge&logo=discourse&logoColor=white" alt="ENT UVSQ" />
-    </a>
+    <a href="https://www.iut-velizy-rambouillet.uvsq.fr/"><img src="https://img.shields.io/badge/Site_Officiel-IUT_Vélizy--Rambouillet-005596?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site IUT" /></a>
+    <a href="https://www.uvsq.fr/"><img src="https://img.shields.io/badge/Université-UVSQ-008489?style=for-the-badge&logo=academia&logoColor=white" alt="UVSQ" /></a>
+    <a href="https://ent.uvsq.fr/"><img src="https://img.shields.io/badge/Portail-ENT_UVSQ-2E3440?style=for-the-badge&logo=discourse&logoColor=white" alt="ENT UVSQ" /></a>
   </p>
 </div>
 
@@ -32,10 +26,11 @@ Cette organisation centralise le code source des applications pédagogiques, adm
 
 | Projet | Description | Technologies | Statut | Accès |
 | :--- | :--- | :--- | :---: | :---: |
-| **[edtpp](https://github.com/IUT-Velizy-Rambouillet/edtpp)** | **EDT++** — Panneau d'affichage dynamique (emplois du temps et informations sur les écrans) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | 🟢 Actif | 🔒 Interne |
+| **[edtpp](https://github.com/IUT-Velizy-Rambouillet/edtpp)** | **EDT++** — Affichage dynamique sur les écrans de l'IUT : emplois du temps, transports, météo, état des services, annonces et mode alerte | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | 🟢 Actif | 🔒 Interne |
 | **[vertex](https://github.com/IUT-Velizy-Rambouillet/vertex)** | **Vertex** — Gestion du réseau des salles (bascule des VLAN, mode examen) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/-Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white) ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) | 🟢 Actif | 🔒 Interne |
-| **[bifrost](https://github.com/IUT-Velizy-Rambouillet/bifrost)** | **Bifrost** — Plateforme de dépôt de travaux (rendus, examens) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | 🟢 Actif | 🔒 Interne |
-| **[heimdall](https://github.com/IUT-Velizy-Rambouillet/heimdall)** | **Heimdall** — Signalement et suivi des pannes en salle (QR code par salle, tickets) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) | 🟢 Actif | 🔒 Interne |
+| **[bifrost](https://github.com/IUT-Velizy-Rambouillet/bifrost)** | **Bifrost** — Plateforme de dépôt de travaux (rendus, examens) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/-Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | 🟢 Actif | 🔒 Interne |
+| **[heimdall](https://github.com/IUT-Velizy-Rambouillet/heimdall)** | **Heimdall** — Signalement et suivi des pannes en salle (QR code par salle, tickets) | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) | 🟢 Actif | 🔒 Interne |
+| **[signature](https://github.com/IUT-Velizy-Rambouillet/signature)** | **Signature** — Générateur de signature mail aux couleurs de l'UVSQ (connexion CAS, aperçu en direct) | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | 🟢 Actif | 🔒 Interne |
 | **[horae](https://github.com/IUT-Velizy-Rambouillet/horae)** | **Horae** — _description à venir_ | ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | 🟢 Actif | 🔒 Interne |
 
 ---
@@ -68,7 +63,10 @@ Nos outils accompagnent le quotidien des équipes et des étudiants répartis su
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
